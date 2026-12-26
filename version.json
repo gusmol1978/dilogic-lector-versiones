@@ -6,18 +6,18 @@
   "sha256": "d7df3c29aa11d23b987dea59e478756fee0b7ead7284e127e04fa06cce4d8e87",
   "placas": {
     "lilygo-t-sim7080g-s3": {
-      "codigo": 7,
-      "nombre": "0.7",
-      "novedades": "Página web con las lecturas en vivo, en una red WiFi propia. Se prende desde la app.",
-      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-lilygo-t-sim7080g-s3-0.7.dlp",
-      "sha256": "eab3c38a952f57840dd8422b25622d429fb70a2adb6a3b120f093462f9f9aece"
+      "codigo": 8,
+      "nombre": "0.8",
+      "novedades": "Guarda hasta 10.000 lecturas sin el celular. Página web para verlas en una computadora, que se prende desde la app.",
+      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-lilygo-t-sim7080g-s3-0.8.dlp",
+      "sha256": "085b1c90a3c9fbdfe66a08125aad875010e9ebb84f1548b729cd5916b7fbf9ef"
     },
     "esp32-wroom-sim": {
-      "codigo": 7,
-      "nombre": "0.7",
-      "novedades": "Guarda la fecha de lo que lee sin el celular.",
-      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-esp32-wroom-sim-0.7.dlp",
-      "sha256": "97487bbe59b52a1815912c362ecb31badeb5ab4bb30b07e884ae2edd15c0589f"
+      "codigo": 8,
+      "nombre": "0.8",
+      "novedades": "Guarda hasta 1.900 lecturas sin el celular, con su fecha.",
+      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-esp32-wroom-sim-0.8.dlp",
+      "sha256": "0d7c79aaafb7653e589d7e1e52a3bc3f3466830a427c86ab944ac90b12186a67"
     }
   }
 }
