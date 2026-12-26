@@ -1,9 +1,9 @@
 {
-  "codigo": 6,
-  "nombre": "0.6",
-  "novedades": "Actualiza el programa de la placa por Bluetooth, sin cable",
-  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.6.apk",
-  "sha256": "e737941fe366590d2a255574350655ab03253b153947ca352d9bb435e071bd97",
+  "codigo": 7,
+  "nombre": "0.7",
+  "novedades": "Pantalla de inicio de Dilogic Traza 300",
+  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.7.apk",
+  "sha256": "8ff1a60470c9872f297b2526699ebdb5627d66a489ab85a5284971532d3cd924",
   "placas": {
     "lilygo-t-sim7080g-s3": {
       "codigo": 5,
