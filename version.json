@@ -1,23 +1,23 @@
 {
-  "codigo": 10,
-  "nombre": "0.10",
-  "novedades": "Ver las lecturas en una computadora: se prende en Equipo. Las lecturas que la placa guarda sin el celular conservan la fecha.",
-  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.10.apk",
-  "sha256": "d7df3c29aa11d23b987dea59e478756fee0b7ead7284e127e04fa06cce4d8e87",
+  "codigo": 11,
+  "nombre": "0.11",
+  "novedades": "La app muestra si la red de la placa está andando y, si no arranca, por qué.",
+  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.11.apk",
+  "sha256": "676ea421f662382e7fdc791e223eafc45c1bb2665f7fea011dee65c8b2c29417",
   "placas": {
     "lilygo-t-sim7080g-s3": {
-      "codigo": 8,
-      "nombre": "0.8",
-      "novedades": "Guarda hasta 10.000 lecturas sin el celular. Página web para verlas en una computadora, que se prende desde la app.",
-      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-lilygo-t-sim7080g-s3-0.8.dlp",
-      "sha256": "085b1c90a3c9fbdfe66a08125aad875010e9ebb84f1548b729cd5916b7fbf9ef"
+      "codigo": 9,
+      "nombre": "0.9",
+      "novedades": "Avisa si la red WiFi no arranca y el motivo. Hasta 10.000 lecturas sin el celular. Página web para verlas en una computadora.",
+      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-lilygo-t-sim7080g-s3-0.9.dlp",
+      "sha256": "4736325edf68e6895a1ec7b3b974ba33198dde91bbd530cc2645a44c2b387c78"
     },
     "esp32-wroom-sim": {
-      "codigo": 8,
-      "nombre": "0.8",
+      "codigo": 9,
+      "nombre": "0.9",
       "novedades": "Guarda hasta 1.900 lecturas sin el celular, con su fecha.",
-      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-esp32-wroom-sim-0.8.dlp",
-      "sha256": "0d7c79aaafb7653e589d7e1e52a3bc3f3466830a427c86ab944ac90b12186a67"
+      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-esp32-wroom-sim-0.9.dlp",
+      "sha256": "2973c36fed77e5c789e6031a00990ede19bdec32616664da935202e3e5bbb4a3"
     }
   }
 }
