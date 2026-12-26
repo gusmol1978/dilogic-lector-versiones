@@ -11,6 +11,13 @@
       "novedades": "Página web con las lecturas en vivo, en una red WiFi propia. Se prende desde la app.",
       "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-lilygo-t-sim7080g-s3-0.7.dlp",
       "sha256": "eab3c38a952f57840dd8422b25622d429fb70a2adb6a3b120f093462f9f9aece"
+    },
+    "esp32-wroom-sim": {
+      "codigo": 7,
+      "nombre": "0.7",
+      "novedades": "Guarda la fecha de lo que lee sin el celular.",
+      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-esp32-wroom-sim-0.7.dlp",
+      "sha256": "97487bbe59b52a1815912c362ecb31badeb5ab4bb30b07e884ae2edd15c0589f"
     }
   }
 }
