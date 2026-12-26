@@ -1,16 +1,16 @@
 {
-  "codigo": 9,
-  "nombre": "0.9",
-  "novedades": "Ícono con la marca Dilogic y nombre Traza 300. La marca se ve en todas las pantallas. Baja miles de lecturas guardadas en la placa de una vez.",
-  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.9.apk",
-  "sha256": "61c9471e88fe3730bd4622e36c83237b204222ab955c1c3624eca25b38733af8",
+  "codigo": 10,
+  "nombre": "0.10",
+  "novedades": "Ver las lecturas en una computadora: se prende en Equipo. Las lecturas que la placa guarda sin el celular conservan la fecha.",
+  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.10.apk",
+  "sha256": "d7df3c29aa11d23b987dea59e478756fee0b7ead7284e127e04fa06cce4d8e87",
   "placas": {
     "lilygo-t-sim7080g-s3": {
-      "codigo": 6,
-      "nombre": "0.6",
-      "novedades": "Guarda unas 24.500 lecturas sin el celular, antes eran 150.",
-      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-lilygo-t-sim7080g-s3-0.6.dlp",
-      "sha256": "6c783d3e12f9249bcc338c8c7ca90ec2e2503a03739a8638695eec02c1f64a7b"
+      "codigo": 7,
+      "nombre": "0.7",
+      "novedades": "Página web con las lecturas en vivo, en una red WiFi propia. Se prende desde la app.",
+      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-lilygo-t-sim7080g-s3-0.7.dlp",
+      "sha256": "eab3c38a952f57840dd8422b25622d429fb70a2adb6a3b120f093462f9f9aece"
     }
   }
 }
