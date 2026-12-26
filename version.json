@@ -1,7 +1,16 @@
 {
-  "codigo": 5,
-  "nombre": "0.5",
-  "novedades": "El botón Actualizar ya baja las versiones nuevas",
-  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.5.apk",
-  "sha256": "cad812c68fb911d6b2cf9677dbf90cda81b29759a631efd035efaf9a41ffc1fe"
+  "codigo": 6,
+  "nombre": "0.6",
+  "novedades": "Actualiza el programa de la placa por Bluetooth, sin cable",
+  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.6.apk",
+  "sha256": "e737941fe366590d2a255574350655ab03253b153947ca352d9bb435e071bd97",
+  "placas": {
+    "lilygo-t-sim7080g-s3": {
+      "codigo": 5,
+      "nombre": "0.5",
+      "novedades": "Igual que la 0.4: es para probar la actualización sin cable",
+      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-lilygo-t-sim7080g-s3-0.5.dlp",
+      "sha256": "bff2a38a702675a89ab05db1b80af4dec52ec7874e579f5edeee9a24b3110008"
+    }
+  }
 }
