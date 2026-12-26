@@ -1,6 +1,6 @@
 # Dilogic Lector: instaladores
 
-Última versión de la app para Android: [dilogic-lector-0.7.apk](dilogic-lector-0.7.apk).
+Última versión de la app para Android: [dilogic-lector-0.8.apk](dilogic-lector-0.8.apk).
 
 La app busca acá las versiones nuevas con el botón "Actualizar". Para usarla hace falta una clave de activación.
 

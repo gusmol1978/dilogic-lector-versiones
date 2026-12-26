@@ -1,9 +1,9 @@
 {
-  "codigo": 7,
-  "nombre": "0.7",
-  "novedades": "Pantalla de inicio de Dilogic Traza 300",
-  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.7.apk",
-  "sha256": "8ff1a60470c9872f297b2526699ebdb5627d66a489ab85a5284971532d3cd924",
+  "codigo": 8,
+  "nombre": "0.8",
+  "novedades": "Pantalla de inicio Traza 300, y la última lectura queda siempre a la vista",
+  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.8.apk",
+  "sha256": "588f4e3be94c57eba846d0a023f47f82623e784d3a5fccd30311f77626afbbd2",
   "placas": {
     "lilygo-t-sim7080g-s3": {
       "codigo": 5,
