@@ -1,9 +1,9 @@
 {
-  "codigo": 12,
-  "nombre": "0.12",
-  "novedades": "Enviar la planilla en TXT para el SNIG, entera o por lote, con el número de guía.",
-  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.12.apk",
-  "sha256": "ae4c3e79e5cdecc359c95021b5f02ea82d224d4110fed84b89642142aa4e9578",
+  "codigo": 13,
+  "nombre": "0.13",
+  "novedades": "Seguimiento de cada animal: al leerlo muestra el peso anterior, y la evolución con la ganancia por día.",
+  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.13.apk",
+  "sha256": "ae71801c7d0e647f8d585517912b7723e37e7bddd71deb679f3f707a8496615f",
   "placas": {
     "lilygo-t-sim7080g-s3": {
       "codigo": 10,
