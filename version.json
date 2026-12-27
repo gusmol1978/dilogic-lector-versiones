@@ -1,23 +1,23 @@
 {
-  "codigo": 20,
-  "nombre": "0.20",
-  "novedades": "El TXT para el SNIG sale igual al de TrazaLink.",
-  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.20.apk",
-  "sha256": "67fe738cf2c9d08dd2d2e3ba048bb5280b2eb616fa2cabd3cc19f074caa2d736",
+  "codigo": 21,
+  "nombre": "0.21",
+  "novedades": "Carga planillas desde un TXT de TrazaLink, también abriéndolo desde WhatsApp. Constancia de lectura en PDF, registro de terneros, bajas y vencimiento del operador.",
+  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.21.apk",
+  "sha256": "27a4193d488b545211ee59d43afa121a9571c9ce78304452687eaf4361502a75",
   "placas": {
     "lilygo-t-sim7080g-s3": {
-      "codigo": 10,
-      "nombre": "0.10",
-      "novedades": "En la página para la computadora se marcan lecturas, o las últimas que quieras, y se descarga el TXT para el SNIG.",
-      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-lilygo-t-sim7080g-s3-0.10.dlp",
-      "sha256": "35c3d4ca7f1d59f98b5675fcda4c755b2829326aaef0ab732b71cc5b2ebf1829"
+      "codigo": 11,
+      "nombre": "0.11",
+      "novedades": "El TXT de la página para la computadora sale igual al de TrazaLink.",
+      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-lilygo-t-sim7080g-s3-0.11.dlp",
+      "sha256": "a135ceb0b6aa44e77451dd0280a4f8bc3127de254451aedc5185cb31b7b61d8e"
     },
     "esp32-wroom-sim": {
-      "codigo": 10,
-      "nombre": "0.10",
-      "novedades": "Sin cambios en esta placa: solo acompaña a la versión con página web.",
-      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-esp32-wroom-sim-0.10.dlp",
-      "sha256": "b283932045f988d1caa032f062b7f6140bc8859a5d774a56bb44689aa56058ee"
+      "codigo": 11,
+      "nombre": "0.11",
+      "novedades": "El TXT de la página para la computadora sale igual al de TrazaLink.",
+      "programa": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/placa-esp32-wroom-sim-0.11.dlp",
+      "sha256": "cd642d1fd6c93b1dfe41f21c2919813d8004f72c11f4db8691a2295cfde57459"
     }
   }
 }
