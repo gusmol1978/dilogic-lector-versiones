@@ -1,9 +1,9 @@
 {
-  "codigo": 17,
-  "nombre": "0.17",
-  "novedades": "Instructivos del SIRA dentro de la app, para leerlos sin señal. Están en Equipo.",
-  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.17.apk",
-  "sha256": "3df43034aece159f943faab35b7c8d2d1d84e9dd3245a608e62c15618f42c4e8",
+  "codigo": 18,
+  "nombre": "0.18",
+  "novedades": "Botón LEER flotante en todas las pantallas. Se arrastra, y se apaga en Equipo.",
+  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.18.apk",
+  "sha256": "514993b7ee922e91e79ede0f3a10e93cd4f914be359c6aef54cb8cd03a175ecb",
   "placas": {
     "lilygo-t-sim7080g-s3": {
       "codigo": 10,
