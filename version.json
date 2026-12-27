@@ -1,9 +1,9 @@
 {
-  "codigo": 16,
-  "nombre": "0.16",
-  "novedades": "Al compartir: nombre del archivo, planilla, lote o animales marcados, y control de los datos para el SNIG.",
-  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.16.apk",
-  "sha256": "a521ea6eb433fdc43dd01b16f0f968116137d9f1d7e69db08bb0a305a0896f8d",
+  "codigo": 17,
+  "nombre": "0.17",
+  "novedades": "Instructivos del SIRA dentro de la app, para leerlos sin señal. Están en Equipo.",
+  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.17.apk",
+  "sha256": "3df43034aece159f943faab35b7c8d2d1d84e9dd3245a608e62c15618f42c4e8",
   "placas": {
     "lilygo-t-sim7080g-s3": {
       "codigo": 10,
