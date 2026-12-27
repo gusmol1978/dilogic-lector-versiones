@@ -1,9 +1,9 @@
 {
-  "codigo": 19,
-  "nombre": "0.19",
-  "novedades": "Planilla para movimientos con guía: controla que estén todos los animales declarados y avisa antes de que venza el plazo para mandar los datos.",
-  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.19.apk",
-  "sha256": "cca4338bb527b8d06022bbbdc91f0d3283e3661e38f369af5401cc2fc99e81bf",
+  "codigo": 20,
+  "nombre": "0.20",
+  "novedades": "El TXT para el SNIG sale igual al de TrazaLink.",
+  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.20.apk",
+  "sha256": "67fe738cf2c9d08dd2d2e3ba048bb5280b2eb616fa2cabd3cc19f074caa2d736",
   "placas": {
     "lilygo-t-sim7080g-s3": {
       "codigo": 10,
