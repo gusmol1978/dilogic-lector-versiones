@@ -1,9 +1,9 @@
 {
-  "codigo": 14,
-  "nombre": "0.14",
-  "novedades": "LEER abajo de todo, menú plegable, resumen al costado y PDF para compartir. Más liviana al cargar datos.",
-  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.14.apk",
-  "sha256": "0649e3c8851772b76cb6e5a37bb620f049882918bd02e8dde553688a588f5b28",
+  "codigo": 15,
+  "nombre": "0.15",
+  "novedades": "Al compartir se elige el nombre del archivo y qué va: toda la planilla, un lote o los animales marcados.",
+  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.15.apk",
+  "sha256": "f74e78bc839356968fb766d3abc86fe2ffaa06feb97ef74f14cbb43c75ee43bf",
   "placas": {
     "lilygo-t-sim7080g-s3": {
       "codigo": 10,
