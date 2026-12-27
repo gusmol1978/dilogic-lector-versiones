@@ -1,9 +1,9 @@
 {
-  "codigo": 13,
-  "nombre": "0.13",
-  "novedades": "Seguimiento de cada animal: al leerlo muestra el peso anterior, y la evolución con la ganancia por día.",
-  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.13.apk",
-  "sha256": "ae71801c7d0e647f8d585517912b7723e37e7bddd71deb679f3f707a8496615f",
+  "codigo": 14,
+  "nombre": "0.14",
+  "novedades": "LEER abajo de todo, menú plegable, resumen al costado y PDF para compartir. Más liviana al cargar datos.",
+  "apk": "https://raw.githubusercontent.com/gusmol1978/dilogic-lector-versiones/main/dilogic-lector-0.14.apk",
+  "sha256": "0649e3c8851772b76cb6e5a37bb620f049882918bd02e8dde553688a588f5b28",
   "placas": {
     "lilygo-t-sim7080g-s3": {
       "codigo": 10,
